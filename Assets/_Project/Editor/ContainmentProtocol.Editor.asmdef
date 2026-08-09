@@ -1,0 +1,16 @@
+{
+  "name": "ContainmentProtocol.Editor",
+  "rootNamespace": "ContainmentProtocol.Editor",
+  "references": [
+    "ContainmentProtocol.Runtime",
+    "UnityEngine.UI",
+    "UnityEngine.AnimationModule",
+    "UnityEditor.AnimationModule",
+    "Unity.RenderPipelines.Core.Runtime",
+    "Unity.RenderPipelines.Universal.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "autoReferenced": true
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ContainmentProtocol.EditModeTests",
+  "rootNamespace": "ContainmentProtocol.Tests",
+  "references": [
+    "ContainmentProtocol.Runtime"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "autoReferenced": false
+}

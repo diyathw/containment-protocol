@@ -1,0 +1,9 @@
+{
+  "name": "ContainmentProtocol.Runtime",
+  "rootNamespace": "ContainmentProtocol",
+  "references": [
+    "UnityEngine.UI",
+    "UnityEngine.AnimationModule"
+  ],
+  "autoReferenced": true
+}
