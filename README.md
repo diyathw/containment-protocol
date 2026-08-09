@@ -1,6 +1,8 @@
 # Containment Protocol
 
-Containment Protocol is a local Unity prototype set in a damaged biological research laboratory. The current milestone focuses on a playable Phase 1 loop: explore the lab, repair three critical systems, and stabilize the facility before sterilization begins.
+Containment Protocol is a small personal Unity experiment made for fun and to try something new. It is a learning prototype rather than a production or commercial game.
+
+The current build explores a simple laboratory-survival loop: move through a damaged research facility, repair three critical systems, and stabilize the lab before sterilization begins. The project is also a practical sandbox for experimenting with Unity architecture, URP presentation, imported assets, and automated EditMode tests.
 
 ## Current prototype
 
@@ -78,7 +80,7 @@ ProjectSettings/    Versioned Unity project settings
 
 ## Scope
 
-This repository currently contains the local Phase 1 prototype. Infection, voting, vaccines, weapon authorization, online multiplayer, voice chat, and dedicated-server deployment are deliberately deferred.
+This is an experimental hobby project, so its scope may change as new ideas and Unity features are explored. The repository currently contains the local Phase 1 prototype. Infection, voting, vaccines, weapon authorization, online multiplayer, voice chat, and dedicated-server deployment are not implemented.
 
 See [DEVELOPMENT.md](DEVELOPMENT.md) for architecture details, playtest steps, and the planned networking direction.
 
